@@ -7,7 +7,7 @@ python-dotenv==1.2.4
 xarray==2026.9.0
 h5netcdf==1.8.3
 h5py==3.16.0
-geopandas==1.2.0
+geopandas==1.2.1
 regionmask==0.13.0
 scipy==1.18.1
 pymannkendall==1.4.3
